@@ -1,0 +1,9 @@
+# The dsh-secret-guard bundle patch: adds one row to the profile root.
+# The row is addressed by id `secret-guard`; the profile's own cordis.patch.yml
+# or a --patch overlay can replace its config (the last layer to touch the row wins).
+- insert:
+    - id: secret-guard
+      name: 'dsh-secret-guard'
+      config:
+        enabled: true
+        debug: false
